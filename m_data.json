@@ -1,0 +1,50 @@
+[
+    {
+        "ID": 5,
+        "name": "Amlod",
+        "price": 80,
+        "stock": 30
+    },
+    {
+        "ID": 8,
+        "name": "Asvit",
+        "price": 60,
+        "stock": 30
+    },
+    {
+        "ID": 4,
+        "name": "Decold",
+        "price": 30,
+        "stock": 60
+    },
+    {
+        "ID": 7,
+        "name": "Flaxon",
+        "price": 30,
+        "stock": 3
+    },
+    {
+        "ID": 6,
+        "name": "Myload",
+        "price": 80,
+        "stock": 40
+    },
+    {
+        "ID": 1,
+        "name": "Paracetamole",
+        "price": 10,
+        "stock": 50
+    },
+    {
+        "ID": 2,
+        "name": "Sinex",
+        "price": 30,
+        "stock": 10
+    },
+    {
+        "ID": 9,
+        "name": "amoxilin",
+        "price": 80,
+        "stock": 30
+    }
+]
